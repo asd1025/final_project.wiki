@@ -3,5 +3,8 @@ Final Project
 목록
 
 1. [1주차 (erd/ 다이어그램)_1차](https://github.com/asd1025/final_project/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C(ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)_1%EC%B0%A8)
+1-1. [1주차 (erd/ 다이어그램)_2차](https://github.com/asd1025/final_project/wiki/1%EC%A3%BC%EC%B0%A8-(erd--%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)_2%EC%B0%A8)
+
+
 
 
