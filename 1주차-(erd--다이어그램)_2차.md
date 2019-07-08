@@ -1,6 +1,6 @@
 
 # erd
-![](https://github.com/asd1025/final_project/blob/master/final_pj_2.PNG)
+![](https://github.com/asd1025/final_project/blob/master/final_pj_2.png)
 
 
 # 다이어그램
