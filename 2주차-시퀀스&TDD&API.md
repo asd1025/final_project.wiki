@@ -5,3 +5,6 @@
 
 
 ![로그인](https://github.com/asd1025/final_project/blob/master/%EB%A1%9C%EA%B7%B8%EC%9D%B8_sq.PNG)
+
+
+![장바구니](https://github.com/asd1025/final_project/blob/master/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88_sq.PNG)
