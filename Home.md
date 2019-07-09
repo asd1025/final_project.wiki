@@ -8,6 +8,8 @@
 
    1-2. [2차](https://github.com/asd1025/final_project/wiki/1%EC%A3%BC%EC%B0%A8-(erd--%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)_2%EC%B0%A8)
 
+2. 2주차 (시퀀스/TDD/API)
+   [2주차](https://github.com/asd1025/final_project/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%9C%ED%80%80%EC%8A%A4&TDD&API)
 
 
 
