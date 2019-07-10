@@ -8,3 +8,5 @@
 
 
 ![장바구니](https://github.com/asd1025/final_project/blob/master/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88_sq.PNG)
+
+![구매하기](https://github.com/asd1025/final_project/blob/master/%EA%B5%AC%EB%A7%A4_sq.PNG)
