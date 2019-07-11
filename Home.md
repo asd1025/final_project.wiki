@@ -11,7 +11,7 @@
 2. 2주차 (시퀀스/TDD/API)
    [2주차](https://github.com/asd1025/final_project/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%9C%ED%80%80%EC%8A%A4&TDD&API)
 
-   [회원](https://github.com/asd1025/final_project/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%9C%ED%80%80%EC%8A%A4&TDD&API)
+   [회원](https://github.com/asd1025/final_project/wiki/%ED%9A%8C%EC%9B%90-(%EC%8B%9C%ED%80%80%EC%8A%A4-api-TDD))
 
 
 
