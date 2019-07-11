@@ -1,6 +1,8 @@
 
-### 1. 회원가입
-
+### 회원
+- 아이디 중복 조회
+- 회원가입 
+- 로그인
 
 ![회원가입](https://github.com/asd1025/final_project/blob/master/docs/diagram/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_sq.PNG)
 
