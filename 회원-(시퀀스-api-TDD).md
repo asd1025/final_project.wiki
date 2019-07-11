@@ -4,12 +4,10 @@
 
 ![회원가입](https://github.com/asd1025/final_project/blob/master/docs/diagram/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_sq.PNG)
 
- 시나리오
+ ###### 시나리오
 
 
 ```
-
-`
 사용자 : 비회원 고객
 설명 : 비회원 고객이 회원가입 하는 시퀀스
 사전 조건 : 회원이 아닌 고객
@@ -29,11 +27,9 @@
     (아이디 중복체크를 안했거나, 필수기입에 미기입했다면 해당 부분에 포커스를 준다)
  11. 회원 정보를 저장한다 (시스템)
  12. 회원가입 완료 페이지를 보여준다(시스템)
-`
-
-
-
-![회원uri](https://github.com/asd1025/final_project/blob/master/docs/imgs/user_uri.PNG)
-
 
 ```
+
+ ###### user api
+
+![회원uri](https://github.com/asd1025/final_project/blob/master/docs/imgs/user_uri.PNG)
