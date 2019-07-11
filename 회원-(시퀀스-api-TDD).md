@@ -29,5 +29,4 @@
  12. 회원가입 완료 페이지를 보여준다(시스템)
 
 
-![회원uri](https://github.com/asd1025/final_project/blob/master/docs/imgs/user_uri.PNG)
 ```
