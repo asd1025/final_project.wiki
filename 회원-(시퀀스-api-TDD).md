@@ -27,4 +27,7 @@
     (아이디 중복체크를 안했거나, 필수기입에 미기입했다면 해당 부분에 포커스를 준다)
  11. 회원 정보를 저장한다 (시스템)
  12. 회원가입 완료 페이지를 보여준다(시스템)
+
+
+![회원uri](https://github.com/asd1025/final_project/blob/master/docs/imgs/user_uri.PNG)
 ```
