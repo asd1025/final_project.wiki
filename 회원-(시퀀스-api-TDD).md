@@ -62,7 +62,7 @@
 @Test
 	public void testCheckId() throws Exception {
 				ResultActions resultActions = mockMvc 
-						.perform(get("/api/user/checkid/{id}", "user1").contentType(MediaType.APPLICATION_JSON));
+				.perform(get("/api/user/checkid/{id}", "user1").contentType(MediaType.APPLICATION_JSON));
 				resultActions.andExpect(status().isOk()).andDo(print()).
 				andExpect(jsonPath("$.result",is("success")))
 				.andExpect(jsonPath("$.data",is("user1")));
@@ -144,9 +144,9 @@
 		userVo.setId("user2");
 		userVo.setPassword("1234");
 		ResultActions resultActions = mockMvc 
-				.perform(post("/api/user/login")
-						.contentType(MediaType.APPLICATION_JSON)
-						.content(new Gson().toJson(userVo)));
+		.perform(post("/api/user/login")
+		.contentType(MediaType.APPLICATION_JSON)
+		.content(new Gson().toJson(userVo)));
 		
 		resultActions.andExpect(status().isOk()).andDo(print()).
 		andExpect(jsonPath("$.result",is("success")));
