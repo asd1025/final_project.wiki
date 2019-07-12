@@ -61,11 +61,11 @@
 ```java
 @Test
 	public void testCheckId() throws Exception {
-				ResultActions resultActions = mockMvc 
-				.perform(get("/api/user/checkid/{id}", "user1").contentType(MediaType.APPLICATION_JSON));
-				resultActions.andExpect(status().isOk()).andDo(print()).
-				andExpect(jsonPath("$.result",is("success")))
-				.andExpect(jsonPath("$.data",is("user1")));
+	ResultActions resultActions = mockMvc 
+        .perform(get("/api/user/checkid/{id}", "user1").contentType(MediaType.APPLICATION_JSON));
+	resultActions.andExpect(status().isOk()).andDo(print()).
+	andExpect(jsonPath("$.result",is("success")))
+	.andExpect(jsonPath("$.data",is("user1")));
 	}
 ```
 
