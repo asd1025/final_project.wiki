@@ -35,3 +35,122 @@
  ###### user api
 
 ![회원uri](https://github.com/asd1025/final_project/blob/master/docs/imgs/user_uri.PNG)
+
+
+
+
+```java
+/**
+	 *  아이디 중복 체크
+	 *  Get으로 받은 id의 중복체크
+	 *  true : id 사용불가 (중복) / false : id 사용 가능
+	 * **/
+	@ApiOperation(value="아이디 중복 조회")
+	@RequestMapping(value="/checkid/{id}",method=RequestMethod.GET)
+	public JSONResult checkId(@PathVariable(value="id") String id) {
+		System.out.println(id);
+		
+		return JSONResult.success(id);
+	}
+```
+
+
+
+
+
+```java
+@Test
+	public void testCheckId() throws Exception {
+				ResultActions resultActions = mockMvc 
+						.perform(get("/api/user/checkid/{id}", "user1").contentType(MediaType.APPLICATION_JSON));
+				resultActions.andExpect(status().isOk()).andDo(print()).
+				andExpect(jsonPath("$.result",is("success")))
+				.andExpect(jsonPath("$.data",is("user1")));
+	}
+```
+
+
+
+
+
+```java
+/**
+	 * 회원 가입 
+	 * POST 방식으로 회원 기본 정보를 받는다.
+	 * Gender는 기본:MALE
+	 * MembershipStatus는 기본:MEMBER
+	 * 
+	 * */
+	@ApiOperation(value="회원 가입")
+	@RequestMapping(value="/join",method=RequestMethod.POST)
+	public JSONResult join(@RequestBody UserVo userVo) {
+		userService.join(userVo);
+		return JSONResult.success(userVo);
+	}
+```
+
+
+
+```java
+@Test
+	public void testJoin() throws Exception {
+		UserVo userVo=new UserVo();
+		userVo.setId("user2");
+		userVo.setPassword("1234");
+		userVo.setName("김가나");
+		userVo.setPhone("010-9999-4444");
+		userVo.setEmail("asd@naver.com");
+		userVo.setBirth("920101");
+		
+		ResultActions resultActions = mockMvc 
+				.perform(post("/api/user/join")
+				.contentType(MediaType.APPLICATION_JSON)
+				.content(new Gson().toJson(userVo)));
+					
+		resultActions.andExpect(status().isOk()).andDo(print()).
+		andExpect(jsonPath("$.result",is("success")));
+	}
+```
+
+
+
+
+
+```java
+/**
+	 * 로그인 check
+	 * POST로 받은 ID, PASSWORD로 로그인 체크를 하여,
+	 * 존재한다면 해당 UserVo 객체를, 없다면 null 을 반환한
+	 * 로그인 성공시 authUser session에 저장한다
+	 **/
+	@ApiOperation(value="로그인")
+	@RequestMapping(value="/login",method=RequestMethod.POST)
+	public JSONResult login(@RequestBody UserVo userVo,HttpSession session) {
+		UserVo authUser = userService.login(userVo);
+		if(authUser!=null) {
+			session.setAttribute("authUser", authUser);
+			return JSONResult.success(userVo);
+		}
+		return JSONResult.fail("loginfail");
+	}
+```
+
+
+
+```java
+@Test
+	public void testLogin() throws Exception {
+		UserVo userVo=new UserVo();
+		userVo.setId("user2");
+		userVo.setPassword("1234");
+		ResultActions resultActions = mockMvc 
+				.perform(post("/api/user/login")
+						.contentType(MediaType.APPLICATION_JSON)
+						.content(new Gson().toJson(userVo)));
+		
+		resultActions.andExpect(status().isOk()).andDo(print()).
+		andExpect(jsonPath("$.result",is("success")));
+	}
+```
+
+
