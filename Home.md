@@ -15,7 +15,9 @@
 
 
 3. 3주차 (tdd/controller/ api)
-   [회원기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9B%90%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
-   [카트기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%EC%B9%B4%ED%8A%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+
+[회원기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9B%90%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+
+[카트기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%EC%B9%B4%ED%8A%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
 
