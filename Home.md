@@ -23,3 +23,4 @@
    [카트기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%EC%B9%B4%ED%8A%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
    
    [7.17작업](https://github.com/asd1025/final_project/wiki/7.17-%EC%9E%91%EC%97%85table)
+   [7.18작업](https://github.com/asd1025/final_project/wiki/7.18-%EC%9E%91%EC%97%85table)
