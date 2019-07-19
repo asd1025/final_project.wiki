@@ -24,3 +24,4 @@
    
    [7.17작업](https://github.com/asd1025/final_project/wiki/7.17-%EC%9E%91%EC%97%85table)
    [7.18작업](https://github.com/asd1025/final_project/wiki/7.18-%EC%9E%91%EC%97%85table)
+   [7.19작업](https://github.com/asd1025/final_project/wiki/7.19-%EC%9E%91%EC%97%85table)
