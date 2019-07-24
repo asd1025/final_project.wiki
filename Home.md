@@ -29,14 +29,14 @@
 
    [7.22작업](https://github.com/asd1025/final_project/wiki/7.22-%EC%9E%91%EC%97%85table)
 
-  [상품기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+     [상품기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
-  [카테고리기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+     [카테고리기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
-  [옵션기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+     [옵션기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%98%B5%EC%85%98%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
-  [옵션디테일기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+     [옵션디테일기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%98%B5%EC%85%98%EB%94%94%ED%85%8C%EC%9D%BC%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
 
-   [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
-   [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
+      [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
+      [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
