@@ -40,3 +40,4 @@
 
       [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
       [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
+      [7.25작업](https://github.com/asd1025/final_project/wiki/7.25-%EC%9E%91%EC%97%85table)
