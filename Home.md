@@ -38,7 +38,10 @@
      [옵션디테일기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%98%B5%EC%85%98%EB%94%94%ED%85%8C%EC%9D%BC%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
      [주문기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EB%AC%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
+
       [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
       [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
       [7.25작업](https://github.com/asd1025/final_project/wiki/7.25-%EC%9E%91%EC%97%85table)
       [7.26~27작업](https://github.com/asd1025/final_project/wiki/7.27-%EC%9E%91%EC%97%85table)
+
+      [이슈정리]()
