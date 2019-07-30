@@ -53,4 +53,4 @@
       
       [사진기능정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%82%AC%EC%A7%84%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
       
-[이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
+      [이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
