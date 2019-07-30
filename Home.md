@@ -17,17 +17,22 @@
 3. 3주차 (tdd/controller/ api)
 
    [7.16작업](https://github.com/asd1025/final_project/wiki/7.16-%EC%9E%91%EC%97%85table)
+[7.17작업](https://github.com/asd1025/final_project/wiki/7.17-%EC%9E%91%EC%97%85table)
+   [7.18작업](https://github.com/asd1025/final_project/wiki/7.18-%EC%9E%91%EC%97%85table)
+   [7.19작업](https://github.com/asd1025/final_project/wiki/7.19-%EC%9E%91%EC%97%85table)
 
    [회원기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9B%90%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
    [카트기능정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%EC%B9%B4%ED%8A%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
    
-   [7.17작업](https://github.com/asd1025/final_project/wiki/7.17-%EC%9E%91%EC%97%85table)
-   [7.18작업](https://github.com/asd1025/final_project/wiki/7.18-%EC%9E%91%EC%97%85table)
-   [7.19작업](https://github.com/asd1025/final_project/wiki/7.19-%EC%9E%91%EC%97%85table)
+   
 4. 4주차 (tdd/controller/ api)
 
    [7.22작업](https://github.com/asd1025/final_project/wiki/7.22-%EC%9E%91%EC%97%85table)
+   [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
+      [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
+      [7.25작업](https://github.com/asd1025/final_project/wiki/7.25-%EC%9E%91%EC%97%85table)
+      [7.26~27작업](https://github.com/asd1025/final_project/wiki/7.27-%EC%9E%91%EC%97%85table)
 
      [상품기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
@@ -39,11 +44,7 @@
 
      [주문기능정리](https://github.com/asd1025/final_project/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EB%AC%B8%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC)
 
-      [7.23작업](https://github.com/asd1025/final_project/wiki/7.23-%EC%9E%91%EC%97%85table)
-      [7.24작업](https://github.com/asd1025/final_project/wiki/7.24-%EC%9E%91%EC%97%85table)
-      [7.25작업](https://github.com/asd1025/final_project/wiki/7.25-%EC%9E%91%EC%97%85table)
-      [7.26~27작업](https://github.com/asd1025/final_project/wiki/7.27-%EC%9E%91%EC%97%85table)
-
+      
       [이슈정리](https://github.com/asd1025/final_project/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
 
 5. 5주차 (tdd/controller/ api)
