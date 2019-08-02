@@ -50,6 +50,7 @@
 5. 5주차 (tdd/controller/ api)
 
       [7.29작업](https://github.com/asd1025/final_project/wiki/7.29-%EC%9E%91%EC%97%85table)
+      [7.30작업](https://github.com/asd1025/final_project/wiki/7.30-%EC%9E%91%EC%97%85table)
       [7.31작업](https://github.com/asd1025/final_project/wiki/7.31-%EC%9E%91%EC%97%85table)
       [8.1작업](https://github.com/asd1025/final_project/wiki/8.1-%EC%9E%91%EC%97%85table)
 
