@@ -61,4 +61,5 @@
       [이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
 
 6. 6주차 (API/Front)
-      [이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
+
+      [이슈정리](https://github.com/asd1025/final_project/wiki/%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD)
