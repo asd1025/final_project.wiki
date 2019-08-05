@@ -59,3 +59,6 @@
       [상품재고기능정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%83%81%ED%92%88%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%8A%A5)
 
       [이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
+
+6. 6주차 (API/Front)
+      [이슈정리](https://github.com/asd1025/final_project/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%8A%88%EC%A0%95%EB%A6%AC)
